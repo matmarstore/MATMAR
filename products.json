@@ -715,6 +715,28 @@
       "nuevo": false,
       "masvendido": false,
       "id": "sueter-tejido-estilo-streetwea-irac"
+    },
+    {
+      "fotos": [],
+      "disponible": true,
+      "nombre": "Chamarra Varsity negra estilo Off-White – Green Patches",
+      "marca": "Off White",
+      "categoria": "Chamarra",
+      "descripcion": "Chamarra varsity con mangas blancas y parches bordados en verde menta. Diseño urbano que no pasa desapercibido.",
+      "precio": 3249,
+      "promo": 2999,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": true,
+      "masvendido": false,
+      "id": "chamarra-varsity-negra-estilo--l50e"
     }
   ]
 }
