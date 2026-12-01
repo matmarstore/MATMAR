@@ -464,6 +464,29 @@
       "nuevo": false,
       "masvendido": false,
       "id": "chamarra-puffer-corta-mujer-es-j6u4"
+    },
+    {
+      "fotos": [
+        "fotos/mx57uf3qg0g.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Playera blanca estilo The North Face – Landscape",
+      "marca": "The North Face",
+      "categoria": "Playera Casual",
+      "descripcion": "Playera blanca con diseño gráfico de paisaje. Ideal para un look casual y aventurero.",
+      "precio": 599,
+      "promo": 549,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "playera-blanca-estilo-the-nort-ui8v"
     }
   ]
 }
