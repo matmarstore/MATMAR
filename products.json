@@ -533,6 +533,29 @@
       "nuevo": false,
       "masvendido": false,
       "id": "playera-negra-estilo-off-white-i77q"
+    },
+    {
+      "fotos": [
+        "fotos/mx58l5zhmus.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Playera gris estilo Drew House – Smiley",
+      "marca": "Drew House",
+      "categoria": "Playera Casual",
+      "descripcion": "Diseño urbano con smiley gráfico en contraste amarillo. Cómoda, versátil y con mucho estilo.",
+      "precio": 599,
+      "promo": 549,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "X"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": true,
+      "masvendido": false,
+      "id": "playera-gris-estilo-drew-house-lbe9"
     }
   ]
 }
