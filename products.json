@@ -667,6 +667,30 @@
       "nuevo": false,
       "masvendido": false,
       "id": "playera-manga-larga-verde-esti-d7i0"
+    },
+    {
+      "fotos": [
+        "fotos/mx5bfv0x3a8.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Polo verde estilo Lacoste – Classic",
+      "marca": "Lacoste",
+      "categoria": "Playera tipo polo",
+      "descripcion": "Polo verde oscuro con diseño clásico y logotipo bordado. Elegancia deportiva para cualquier ocasión.",
+      "precio": 829,
+      "promo": 779,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": true,
+      "nuevo": true,
+      "masvendido": false,
+      "id": "polo-verde-estilo-lacoste-clas-fxt5"
     }
   ]
 }
