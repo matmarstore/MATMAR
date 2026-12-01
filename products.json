@@ -763,6 +763,30 @@
       "nuevo": false,
       "masvendido": false,
       "id": "sudadera-negra-estilo-fendi-mo-ok7b"
+    },
+    {
+      "fotos": [
+        "fotos/mx5bqtgnic3.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Hoodie negra estilo Fendi – Monster Eyes",
+      "marca": "Fendi",
+      "categoria": "Sudadera",
+      "descripcion": "Hoodie negra con gráfico Monster Eyes y detalles multicolor. Un diseño urbano que destaca a primera vista.",
+      "precio": 2149,
+      "promo": 1999,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "hoodie-negra-estilo-fendi-mons-qxbl"
     }
   ]
 }
