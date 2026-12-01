@@ -579,6 +579,29 @@
       "nuevo": false,
       "masvendido": false,
       "id": "playera-blanca-estilo-drew-hou-o2dw"
+    },
+    {
+      "fotos": [
+        "fotos/mx58qqjo7pg.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Sudadera negra estilo Drew House – Bieber Tennis",
+      "marca": "Drew House",
+      "categoria": "Sudadera",
+      "descripcion": "Sudadera negra con gráfico de pelota de tenis y detalles verde neón. Streetwear con mucha personalidad.",
+      "precio": 1299,
+      "promo": 1199,
+      "tallas": [
+        "S",
+        "M",
+        "X",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": true,
+      "nuevo": true,
+      "masvendido": false,
+      "id": "sudadera-negra-estilo-drew-hou-qt3z"
     }
   ]
 }
