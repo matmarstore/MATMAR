@@ -739,6 +739,30 @@
       "nuevo": true,
       "masvendido": false,
       "id": "chamarra-varsity-negra-estilo--l50e"
+    },
+    {
+      "fotos": [
+        "fotos/mx5bogk4jlq.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Sudadera negra estilo Fendi – Monster Eyes",
+      "marca": "Fendi",
+      "categoria": "Sudadera",
+      "descripcion": "Sudadera negra con gráfico de ojos en tonos amarillo y blanco. Diseño urbano con mucha personalidad.",
+      "precio": 849,
+      "promo": 799,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "sudadera-negra-estilo-fendi-mo-ok7b"
     }
   ]
 }
