@@ -643,6 +643,30 @@
       "nuevo": false,
       "masvendido": false,
       "id": "chamarra-puffer-naranja-estilo-qh0l"
+    },
+    {
+      "fotos": [
+        "fotos/mx5bd4wbzwb.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Playera manga larga verde estilo Adidas Originals",
+      "marca": "Adidas",
+      "categoria": "Playera Casual",
+      "descripcion": "Playera de manga larga en verde olivo con detalles amarillos y diseño deportivo. Un clásico del streetwear.",
+      "precio": 999,
+      "promo": 949,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "playera-manga-larga-verde-esti-d7i0"
     }
   ]
 }
