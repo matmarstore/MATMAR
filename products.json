@@ -487,6 +487,29 @@
       "nuevo": false,
       "masvendido": false,
       "id": "playera-blanca-estilo-the-nort-ui8v"
+    },
+    {
+      "fotos": [
+        "fotos/mx58f0h8gj8.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Chamarra Varsity azul estilo Off-White",
+      "marca": "Off-White",
+      "categoria": "Chamarra",
+      "descripcion": "Chamarra varsity con diseño de parches bordados y combinación azul con blanco. Un estilo urbano que destaca.",
+      "precio": 2149,
+      "promo": 1999,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": true,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "chamarra-varsity-azul-estilo-o-f44k"
     }
   ]
 }
