@@ -556,6 +556,29 @@
       "nuevo": true,
       "masvendido": false,
       "id": "playera-gris-estilo-drew-house-lbe9"
+    },
+    {
+      "fotos": [
+        "fotos/mx58nzencrj.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Playera blanca estilo Drew House – Astronaut",
+      "marca": "Drew House",
+      "categoria": "Playera Casual",
+      "descripcion": "Diseño de astronauta con el icónico smiley de Drew. Un estilo divertido y urbano para destacar.",
+      "precio": 599,
+      "promo": 549,
+      "tallas": [
+        "S",
+        "M",
+        "X",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": true,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "playera-blanca-estilo-drew-hou-o2dw"
     }
   ]
 }
