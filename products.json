@@ -620,6 +620,29 @@
       "nuevo": false,
       "masvendido": false,
       "id": "playera-blanca-estilo-off-whit-nmhb"
+    },
+    {
+      "fotos": [
+        "fotos/mx59qe9ng9d.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Chamarra Puffer naranja estilo The North Face – Nuptse",
+      "marca": "The North Face",
+      "categoria": "Chamarra",
+      "descripcion": "Chamarra acolchada estilo outdoor en combinación naranja y negro. Abrigo, comodidad y estilo urbano en una sola pieza.",
+      "precio": 3199,
+      "promo": 2999,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": true,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "chamarra-puffer-naranja-estilo-qh0l"
     }
   ]
 }
