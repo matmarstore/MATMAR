@@ -510,6 +510,27 @@
       "nuevo": false,
       "masvendido": false,
       "id": "chamarra-varsity-azul-estilo-o-f44k"
+    },
+    {
+      "fotos": [],
+      "disponible": true,
+      "nombre": "Playera negra estilo Off-White – Arrow",
+      "marca": "Off-White",
+      "categoria": "Playera Casual",
+      "descripcion": "Diseño urbano con gráfico de flechas cruzadas. Un básico diferente para destacar tu outfit.",
+      "precio": 599,
+      "promo": 549,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "playera-negra-estilo-off-white-i77q"
     }
   ]
 }
