@@ -602,6 +602,24 @@
       "nuevo": true,
       "masvendido": false,
       "id": "sudadera-negra-estilo-drew-hou-qt3z"
+    },
+    {
+      "fotos": [
+        "fotos/mx59nldrm8j.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Playera blanca estilo Off-White – Back Print",
+      "marca": "Off-White",
+      "categoria": "Playera Casual",
+      "descripcion": "Diseño urbano con estampado tipográfico de gran tamaño en la espalda. Minimalista al frente y llamativa por detrás.",
+      "precio": 699,
+      "promo": 649,
+      "tallas": [],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "playera-blanca-estilo-off-whit-nmhb"
     }
   ]
 }
