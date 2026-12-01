@@ -691,6 +691,30 @@
       "nuevo": true,
       "masvendido": false,
       "id": "polo-verde-estilo-lacoste-clas-fxt5"
+    },
+    {
+      "fotos": [
+        "fotos/mx5bioxa25k.jpg"
+      ],
+      "disponible": true,
+      "nombre": "Suéter tejido estilo Streetwear – Gradient",
+      "marca": "",
+      "categoria": "Sueter",
+      "descripcion": "Suéter tejido con efecto degradado y diseño geométrico. Una pieza diferente para darle personalidad a tus outfits.",
+      "precio": 2199,
+      "promo": 1999,
+      "tallas": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colores": [],
+      "destacado": false,
+      "nuevo": false,
+      "masvendido": false,
+      "id": "sueter-tejido-estilo-streetwea-irac"
     }
   ]
 }
